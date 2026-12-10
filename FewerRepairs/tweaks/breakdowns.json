@@ -1,0 +1,31 @@
+{
+  "tweaks": [
+    {
+      // Average minutes between failures (x2 = half as many)
+      "target": "settings:DCTBreakdownSettings",
+      "mul": {
+        "MeanMinutesBetweenIncidents": 2,     // 14 -> 28
+        "CableDamageMeanMinutes": 2,          // 12 -> 24
+        "DriveMeanMinutes": 2,                // 480 -> 960
+        "RackFilterMeanMinutes": 2,           // 40 -> 80
+        "RackLoopMeanMinutes": 2,             // 32 -> 64
+        "RackMeanMinutesBetweenOutages": 2,   // 36 -> 72
+        // Minimum gaps between failures, so the floor doubles too
+        "MinSecondsBetweenIncidents": 2,      // 60 -> 120
+        "MinSecondsBetweenFailures": 2,       // 200 -> 400
+        "MinSecondsBetweenDriveFailures": 2,  // 180 -> 360
+        "MinSecondsBetweenFilterClogs": 2,    // 120 -> 240
+        "MinSecondsBetweenLoopFouls": 2,      // 120 -> 240
+        "MinSecondsBetweenRackOutages": 2     // 120 -> 240
+      }
+    },
+    {
+      // Mainframe blade failures
+      "target": "settings:DCTMainframeSettings",
+      "mul": {
+        "BladeMeanMinutes": 2,                // 320 -> 640
+        "MinSecondsBetweenBladeFailures": 2   // 240 -> 480
+      }
+    }
+  ]
+}

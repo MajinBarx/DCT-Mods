@@ -1,0 +1,9 @@
+{
+  "id": "LongReach",
+  "name": "Long Reach",
+  "version": "1.0.0",
+  "author": "MajinBarx",
+  "description": "QoL: interact with objects and place cable points from further away.",
+  "min_modkit": "0.1.0",
+  "multiplayer": "any"
+}

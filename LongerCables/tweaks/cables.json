@@ -1,0 +1,9 @@
+{
+  "tweaks": [
+    {
+      // Max cable length in cm: 2000 (20 m) -> 5000 (50 m)
+      "target": "asset:/Game/DCT/Data/DA_DCT_HardwareCatalog.DA_DCT_HardwareCatalog",
+      "set": { "MaxCableLength": 5000 }
+    }
+  ]
+}

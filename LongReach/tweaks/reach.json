@@ -1,0 +1,8 @@
+{
+  "tweaks": [
+    // Interaction / look-at reach in cm: 400 -> 700
+    { "target": "settings:DCTBuildActionSettings", "set": { "LookReach": 700 } },
+    // Cable point placement reach in cm: 900 -> 1500
+    { "target": "settings:DCTCableSettings", "set": { "PointReach": 1500 } }
+  ]
+}

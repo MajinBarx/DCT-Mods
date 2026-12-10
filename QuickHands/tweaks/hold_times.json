@@ -1,0 +1,26 @@
+{
+  "tweaks": [
+    {
+      "target": "settings:DCTBreakdownSettings",
+      "mul": {
+        "BleedHoldSeconds": 0.5,
+        "BreakerPullSeconds": 0.5,
+        "CableCutHoldSeconds": 0.5,
+        "ConnectHoldSeconds": 0.5,
+        "CoolantDrainSeconds": 0.5,
+        "CoolantFillSeconds": 0.5,
+        "CrankHoldSeconds": 0.5,
+        "ExtractHoldSeconds": 0.5,
+        "LeverPullSeconds": 0.5,
+        "PourHoldSeconds": 0.5,
+        "RackRestartHoldSeconds": 0.5,
+        "RestartHoldSeconds": 0.5,
+        "ServiceHoldSeconds": 0.5,
+        "ValveTurnSeconds": 0.5,
+        "WrapTurnSeconds": 0.5
+      }
+    },
+    { "target": "settings:DCTBuildActionSettings", "mul": { "SellHoldSeconds": 0.5 } },
+    { "target": "settings:DCTWorkbenchSettings", "mul": { "HarnessHoldSeconds": 0.5 } }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "FewerRepairs",
+  "name": "Fewer Repairs (half)",
+  "version": "1.0.0",
+  "author": "MajinBarx",
+  "description": "Breakdowns happen half as often: every average interval between failures and every minimum gap between them is doubled.",
+  "min_modkit": "0.1.0",
+  "multiplayer": "host_only"
+}

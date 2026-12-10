@@ -1,0 +1,9 @@
+{
+  "tweaks": [
+    {
+      "target": "settings:DCTBotSettings",
+      "set": { "CarryMax": 4 },                  // 2 -> 4 items per trip
+      "mul": { "CruiseSpeed": 1.5, "VerticalSpeed": 1.5 }  // 260 -> 390, 120 -> 180
+    }
+  ]
+}

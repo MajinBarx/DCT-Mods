@@ -1,0 +1,9 @@
+{
+  "id": "QuickHands",
+  "name": "Quick Hands",
+  "version": "1.0.0",
+  "author": "MajinBarx",
+  "description": "QoL: every hold-to-repair action (valves, levers, cranks, coolant, restarts, cable cuts), selling and the workbench harness take half the time.",
+  "min_modkit": "0.1.0",
+  "multiplayer": "host_only"
+}

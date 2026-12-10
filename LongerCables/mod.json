@@ -1,0 +1,9 @@
+{
+  "id": "LongerCables",
+  "name": "Longer Cables (50 m)",
+  "version": "1.0.0",
+  "author": "MajinBarx",
+  "description": "Raises the maximum cable length from 20 m to 50 m.",
+  "min_modkit": "0.1.0",
+  "multiplayer": "host_only"
+}

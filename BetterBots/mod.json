@@ -1,0 +1,9 @@
+{
+  "id": "BetterBots",
+  "name": "Better Bots",
+  "version": "1.0.0",
+  "author": "MajinBarx",
+  "description": "QoL: service bots carry twice as much and fly 50 % faster.",
+  "min_modkit": "0.1.0",
+  "multiplayer": "host_only"
+}
